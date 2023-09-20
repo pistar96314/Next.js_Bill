@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, FC, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Plans from '@/components/plan';
 import {
@@ -192,7 +192,7 @@ const UnpaidSubscription = ({ subscription, setSubscription }) => {
     <>
       <p className="mb-2">We haven&apos;t been able to make a successful payment and your subscription is currently marked as unpaid.</p>
 
-      <p className="mb-6">Please updated your billing information to regain access.</p>
+      <p className="mb-6">Please update your billing information to regain access.</p>
 
       <p><UpdateBillingLink subscription={subscription} elementType="button" /></p>
 
